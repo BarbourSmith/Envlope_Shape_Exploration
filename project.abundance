@@ -1,13 +1,384 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-1",
-    "name": "Envlope_Shape_Exploration",
-    "topLevel": true,
-    "allAtoms": [],
-    "allConnectors": [],
-    "unitsKey": "MM",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-1",
+  "name": "Envlope_Shape_Exploration",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Rectangle",
+      "x": 0.0403,
+      "y": 0.8527,
+      "uniqueID": "id-11",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 2438.3999999999996,
+          "currentEquation": "8*25.4*12"
+        },
+        {
+          "name": "y length",
+          "ioValue": 1828.7999999999997,
+          "currentEquation": "6*25.4*12"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.1852,
+      "y": 0.2408,
+      "uniqueID": "id-15",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 720,
+          "currentEquation": "720"
+        },
+        {
+          "name": "yDist",
+          "ioValue": 1010,
+          "currentEquation": "1010"
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-2",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "ShrinkWrap",
+      "x": 0.2381,
+      "y": 0.5241,
+      "uniqueID": "id-21",
+      "name": "Shrink Wrap",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.664,
+      "y": 0.5241,
+      "uniqueID": "id-26",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": -3657.5999999999995,
+          "currentEquation": "-12*25.4*12"
+        }
+      ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.5569,
+      "y": 0.4901,
+      "uniqueID": "id-32",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 180,
+          "currentEquation": "180"
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Loft",
+      "x": 0.6726,
+      "y": 0.8414,
+      "uniqueID": "id-38",
+      "ioValues": [
+        {
+          "name": "smooth",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "smooth",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "closedSelection": 0
+    },
+    {
+      "atomType": "Circle",
+      "x": 0.0853,
+      "y": 0.2408,
+      "uniqueID": "id-4",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 1000,
+          "currentEquation": "1000"
+        }
+      ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.8188,
+      "y": 0.762,
+      "uniqueID": "id-44",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 90,
+          "currentEquation": "90"
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.8479,
+      "y": 0.6884,
+      "uniqueID": "id-58",
+      "name": "Above_XY",
+      "ioValues": [
+        {
+          "name": "Input",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-55",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.1538,
+          "uniqueID": "id-56",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Code",
+          "x": 0.4854,
+          "y": 0.3426,
+          "uniqueID": "id-57",
+          "ioValues": [
+            {
+              "name": "shape",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "clearance",
+              "ioValue": 0
+            },
+            {
+              "name": "onlyMoveUp",
+              "ioValue": true
+            }
+          ],
+          "interpreterVersion": 1,
+          "code": "/**\n * Lift Above XY Plane\n *\n * Shifts the incoming geometry straight up in Z so its lowest point sits at\n * `clearance` above the XY plane (Z = 0).\n */\nfunction run(\n  shape: Assembly,\n  clearance: number = 0,\n  onlyMoveUp: boolean = true,\n): Assembly {\n  if (!shape) {\n    throw new Error(\"Connect geometry to the 'shape' input\");\n  }\n\n  // Find the lowest Z across every leaf of the assembly.\n  let minZ = Infinity;\n  shape.onLeafs((leaf) => {\n    const bounds = (leaf.geometry as any).boundingBox?.bounds;\n    // 3D bounds are [[x,y,z],[x,y,z]]; a 2D Drawing only has [[x,y],[x,y]]\n    if (bounds && bounds[0].length > 2) {\n      minZ = Math.min(minZ, bounds[0][2]);\n    }\n    return leaf;\n  });\n\n  if (!isFinite(minZ)) {\n    console.warn(\"No 3D geometry found - passing the input through unchanged\");\n    return shape;\n  }\n\n  // How far up to go to put the bottom of the part at `clearance`.\n  let dz = clearance - minZ;\n  if (onlyMoveUp && dz < 0) {\n    dz = 0; // already above the plane, leave it where it is\n  }\n  if (dz === 0) {\n    return shape;\n  }\n\n  console.log(`Lowest point at Z=${minZ}, lifting by ${dz}`);\n\n  const lifted = shape.onLeafs((leaf) => {\n    const moved = new Assembly(leaf); // keeps color, tags, bom, plane\n    moved.geometry = (leaf.geometry as any).translate(0, 0, dz);\n    return moved;\n  });\n\n  if (!lifted) {\n    throw new Error(\"Input assembly contained no geometry\");\n  }\n  return lifted;\n}",
+          "compiledCode": "\"use strict\";\n/**\n * Lift Above XY Plane\n *\n * Shifts the incoming geometry straight up in Z so its lowest point sits at\n * `clearance` above the XY plane (Z = 0).\n */\nfunction run(shape, clearance = 0, onlyMoveUp = true) {\n    if (!shape) {\n        throw new Error(\"Connect geometry to the 'shape' input\");\n    }\n    // Find the lowest Z across every leaf of the assembly.\n    let minZ = Infinity;\n    shape.onLeafs((leaf) => {\n        const bounds = leaf.geometry.boundingBox?.bounds;\n        // 3D bounds are [[x,y,z],[x,y,z]]; a 2D Drawing only has [[x,y],[x,y]]\n        if (bounds && bounds[0].length > 2) {\n            minZ = Math.min(minZ, bounds[0][2]);\n        }\n        return leaf;\n    });\n    if (!isFinite(minZ)) {\n        console.warn(\"No 3D geometry found - passing the input through unchanged\");\n        return shape;\n    }\n    // How far up to go to put the bottom of the part at `clearance`.\n    let dz = clearance - minZ;\n    if (onlyMoveUp && dz < 0) {\n        dz = 0; // already above the plane, leave it where it is\n    }\n    if (dz === 0) {\n        return shape;\n    }\n    console.log(`Lowest point at Z=${minZ}, lifting by ${dz}`);\n    const lifted = shape.onLeafs((leaf) => {\n        const moved = new Assembly(leaf); // keeps color, tags, bom, plane\n        moved.geometry = leaf.geometry.translate(0, 0, dz);\n        return moved;\n    });\n    if (!lifted) {\n        throw new Error(\"Input assembly contained no geometry\");\n    }\n    return lifted;\n}\n"
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "shape",
+          "ap1ID": "id-56",
+          "ap2ID": "id-57"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-57",
+          "ap2ID": "id-55"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Above_XY/master/project.abundance?sanitize=true",
+        "dateCreated": "2026-08-24T21:19:31Z",
+        "dateModified": "2026-08-24T23:24:02Z",
+        "description": "This atom takes the input geometry and moves it to be above the XY plane",
+        "forks": 0,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Above_XY",
+        "lastFoundGit": "2026-12-06T18:23:38.970Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Above_XY/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 2,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Above_XY/master/README.md?sanitize=true",
+        "searchField": "above_xy barboursmith this atom takes the input geometry and moves it to be above the xy plane ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Above_XY/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0,
+        "userSetAsThumbnail": false,
+        "yyyy": 2026,
+        "repoName": "Above_XY",
+        "isLocal": false
+      },
+      "unitsKey": "MM",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true,
+      "lastReloadedFromGithubAt": 1796601308295
+    }
+  ],
+  "allConnectors": [
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-11",
+      "ap2ID": "id-21"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-15",
+      "ap2ID": "id-21"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-21",
+      "ap2ID": "id-32"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-21",
+      "ap2ID": "id-38"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-26",
+      "ap2ID": "id-38"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-32",
+      "ap2ID": "id-26"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-38",
+      "ap2ID": "id-44"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4",
+      "ap2ID": "id-15"
+    },
+    {
+      "ap2Name": "Input",
+      "ap1ID": "id-44",
+      "ap2ID": "id-58"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-58",
+      "ap2ID": "id-2"
+    }
+  ],
+  "unitsKey": "MM",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }

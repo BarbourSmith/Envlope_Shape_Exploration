@@ -492,6 +492,19 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.42,
+              "y": 0.8,
+              "uniqueID": "id-404",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Grey"
             }
           ],
           "allConnectors": [
@@ -516,8 +529,13 @@
               "ap2ID": "id-282"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-282",
+              "ap2ID": "id-404"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-404",
               "ap2ID": "id-264"
             }
           ],
@@ -676,6 +694,19 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.5,
+              "y": 0.2,
+              "uniqueID": "id-407",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Grey"
             }
           ],
           "allConnectors": [
@@ -710,8 +741,13 @@
               "ap2ID": "id-314"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-314",
+              "ap2ID": "id-407"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-407",
               "ap2ID": "id-288"
             }
           ],
@@ -838,57 +874,687 @@
               ]
             },
             {
-              "atomType": "Extrude",
+              "atomType": "Molecule",
               "x": 0.42,
               "y": 0.8,
-              "uniqueID": "id-342",
+              "uniqueID": "id-410",
+              "name": "Gable Ends",
               "ioValues": [
                 {
-                  "name": "geometry",
+                  "name": "Profile",
                   "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
-                  "name": "height",
-                  "ioValue": -3657.6
+                  "name": "Trim",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
-              ]
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-412",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.1538,
+                  "uniqueID": "id-414",
+                  "name": "Profile",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.2462,
+                  "uniqueID": "id-417",
+                  "name": "Trim",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.18,
+                  "y": 0.44,
+                  "uniqueID": "id-420",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": -20
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.26,
+                  "y": 0.56,
+                  "uniqueID": "id-424",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Intersection",
+                  "x": 0.34,
+                  "y": 0.68,
+                  "uniqueID": "id-430",
+                  "ioValues": [
+                    {
+                      "name": "geometry1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "geometry2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.42,
+                  "y": 0.8,
+                  "uniqueID": "id-434",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 3637.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.5,
+                  "y": 0.2,
+                  "uniqueID": "id-440",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.58,
+                  "y": 0.32,
+                  "uniqueID": "id-446",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Tan"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-414",
+                  "ap2ID": "id-420"
+                },
+                {
+                  "ap2Name": "geometry2",
+                  "ap1ID": "id-417",
+                  "ap2ID": "id-430"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-420",
+                  "ap2ID": "id-424"
+                },
+                {
+                  "ap2Name": "geometry1",
+                  "ap1ID": "id-424",
+                  "ap2ID": "id-430"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-430",
+                  "ap2ID": "id-434"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-430",
+                  "ap2ID": "id-440"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-434",
+                  "ap2ID": "id-440"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-440",
+                  "ap2ID": "id-446"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-446",
+                  "ap2ID": "id-412"
+                }
+              ],
+              "fileTypeVersion": 1
             },
             {
-              "atomType": "Rotate",
+              "atomType": "Molecule",
               "x": 0.5,
               "y": 0.2,
-              "uniqueID": "id-346",
-              "ioValues": [
+              "uniqueID": "id-449",
+              "name": "Corrugated Side Sheets",
+              "topLevel": false,
+              "allAtoms": [
                 {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-451",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 },
                 {
-                  "name": "x-axis degrees",
-                  "ioValue": 90
+                  "atomType": "Code",
+                  "x": 0.18,
+                  "y": 0.2,
+                  "uniqueID": "id-453",
+                  "ioValues": [
+                    {
+                      "name": "width",
+                      "ioValue": 2438.4
+                    },
+                    {
+                      "name": "depth",
+                      "ioValue": 18
+                    },
+                    {
+                      "name": "thickness",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 2235.2,
+                      "currentEquation": "2235.2"
+                    },
+                    {
+                      "name": "radius",
+                      "ioValue": 600,
+                      "currentEquation": "600"
+                    },
+                    {
+                      "name": "pitch",
+                      "ioValue": 10,
+                      "currentEquation": "10"
+                    },
+                    {
+                      "name": "length",
+                      "ioValue": 3657.6,
+                      "currentEquation": "3657.6"
+                    },
+                    {
+                      "name": "wavelength",
+                      "ioValue": 76,
+                      "currentEquation": "76"
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * One side of a crowned sauna roof clad in corrugated sheet whose ribs run side to side:\n * from the ridge down the pitched top, over the rounded corner and down the wall to the\n * floor, so every valley runs downhill to the wall.\n * Axes: X across the building (this is the +X side), Y along it (0 to length), Z up.\n * Envelope: wall at x = width/2 up to z = height - radius, a corner arc of `radius` about\n * (width/2 - radius, height - radius), then a straight top at `pitch` degrees up to the\n * ridge on x = 0. The crests lie on the envelope.\n * The corrugation wave runs along Y: d(u) = depth * (1 - cos(2*pi*(u - length/2) / wavelength)) / 2,\n * measured inward, with a crest at mid-length so a copy turned 180 degrees about Z for\n * the other side lines up with this one.\n * The sheet is one corrugated strip (its section across the ribs) extruded up the wall,\n * revolved round the corner and extruded up the pitched top.\n */\nfunction run(\n  width: number = 2438.4, // envelope width, crest to crest (mm)\n  height: number = 2235.2, // where the corner arcs would meet a flat top (mm)\n  radius: number = 600, // corner radius (mm)\n  pitch: number = 10, // slope of the top, degrees\n  length: number = 3657.6, // sheet length along the building (mm)\n  wavelength: number = 76, // corrugation pitch (mm)\n  depth: number = 18, // corrugation depth, crest to valley (mm)\n  thickness: number = 1, // sheet thickness (mm)\n): Assembly {\n  const L = length;\n  const k = (2 * Math.PI) / wavelength;\n  const u0 = L / 2; // a crest at mid-length\n  const d = (u: number) => (depth * (1 - Math.cos(k * (u - u0)))) / 2;\n  const dd = (u: number) => (depth * k * Math.sin(k * (u - u0))) / 2;\n\n  // Break points along the length: every quarter wave counted from the mid-length crest,\n  // plus both ends, dropping quarter breaks that would leave a sliver at an end\n  const q = wavelength / 4;\n  const us = [0, L];\n  for (let m = Math.ceil(-u0 / q); u0 + m * q < L; m++) {\n    const u = u0 + m * q;\n    if (u > wavelength / 16 && u < L - wavelength / 16) us.push(u);\n  }\n  us.sort((a, b) => a - b);\n\n  // The strip drawn in the XY plane: x = offset along the outward normal (crest at 0,\n  // valleys at -depth), y = position along the building. Hermite cubic pieces.\n  const pieces = (c: number) => {\n    const out: { p0: number[]; p1: number[]; c1: number[]; c2: number[] }[] = [];\n    for (let i = 0; i + 1 < us.length; i++) {\n      const a = us[i];\n      const b = us[i + 1];\n      const h = (b - a) / 3;\n      const p0 = [-d(a) - c, a];\n      const p1 = [-d(b) - c, b];\n      out.push({ p0, p1, c1: [p0[0] - dd(a) * h, p0[1] + h], c2: [p1[0] + dd(b) * h, p1[1] - h] });\n    }\n    return out;\n  };\n  const outer = pieces(0);\n  const inner = pieces(thickness)\n    .reverse()\n    .map((g) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 }));\n  let pen = replicad.draw(outer[0].p0);\n  for (const g of outer) pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n  pen = pen.lineTo(inner[0].p0);\n  for (const g of inner) pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n  const strip = pen.close();\n\n  const hw = width / 2;\n  const cx = hw - radius; // corner centre, x\n  const wallTop = height - radius; // corner centre, z: the top of the straight wall\n  const a = (pitch * Math.PI) / 180;\n  const tx = cx + radius * Math.sin(a); // where the corner meets the pitched top\n  const tz = wallTop + radius * Math.cos(a);\n  const topLen = tx / Math.cos(a); // up the slope to the ridge at x = 0\n  const cornerDeg = 90 - pitch;\n\n  // Wall: the strip lying flat at the floor with its crest on x = width/2, extruded up\n  const wall = strip.sketchOnPlane(\"XY\").extrude(wallTop).translate([hw, 0, 0]);\n\n  // Corner: the strip at the top of the wall, revolved about the corner centre line\n  // (turning +X toward +Z) until it faces up the pitched top\n  const cornerFace = strip.sketchOnPlane(\"XY\").face().translate([hw, 0, wallTop]);\n  const corner = replicad.revolution(cornerFace, [cx, 0, wallTop], [0, -1, 0], cornerDeg);\n\n  // Top: the strip extruded up the slope. Turning it -cornerDeg about Y sends its\n  // extrusion up the slope toward the ridge and its outward offset along the roof normal.\n  const top = strip\n    .sketchOnPlane(\"XY\")\n    .extrude(topLen)\n    .rotate(-cornerDeg, [0, 0, 0], [0, 1, 0])\n    .translate([tx, 0, tz]);\n\n  return new Assembly({\n    geometry: replicad.makeCompound([wall, corner, top]),\n    color: \"#A7AFB4\",\n    tags: [\"corrugated sheet\"],\n  });\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * One side of a crowned sauna roof clad in corrugated sheet whose ribs run side to side:\n * from the ridge down the pitched top, over the rounded corner and down the wall to the\n * floor, so every valley runs downhill to the wall.\n * Axes: X across the building (this is the +X side), Y along it (0 to length), Z up.\n * Envelope: wall at x = width/2 up to z = height - radius, a corner arc of `radius` about\n * (width/2 - radius, height - radius), then a straight top at `pitch` degrees up to the\n * ridge on x = 0. The crests lie on the envelope.\n * The corrugation wave runs along Y: d(u) = depth * (1 - cos(2*pi*(u - length/2) / wavelength)) / 2,\n * measured inward, with a crest at mid-length so a copy turned 180 degrees about Z for\n * the other side lines up with this one.\n * The sheet is one corrugated strip (its section across the ribs) extruded up the wall,\n * revolved round the corner and extruded up the pitched top.\n */\nfunction run(width = 2438.4, // envelope width, crest to crest (mm)\nheight = 2235.2, // where the corner arcs would meet a flat top (mm)\nradius = 600, // corner radius (mm)\npitch = 10, // slope of the top, degrees\nlength = 3657.6, // sheet length along the building (mm)\nwavelength = 76, // corrugation pitch (mm)\ndepth = 18, // corrugation depth, crest to valley (mm)\nthickness = 1) {\n    const L = length;\n    const k = (2 * Math.PI) / wavelength;\n    const u0 = L / 2; // a crest at mid-length\n    const d = (u) => (depth * (1 - Math.cos(k * (u - u0)))) / 2;\n    const dd = (u) => (depth * k * Math.sin(k * (u - u0))) / 2;\n    // Break points along the length: every quarter wave counted from the mid-length crest,\n    // plus both ends, dropping quarter breaks that would leave a sliver at an end\n    const q = wavelength / 4;\n    const us = [0, L];\n    for (let m = Math.ceil(-u0 / q); u0 + m * q < L; m++) {\n        const u = u0 + m * q;\n        if (u > wavelength / 16 && u < L - wavelength / 16)\n            us.push(u);\n    }\n    us.sort((a, b) => a - b);\n    // The strip drawn in the XY plane: x = offset along the outward normal (crest at 0,\n    // valleys at -depth), y = position along the building. Hermite cubic pieces.\n    const pieces = (c) => {\n        const out = [];\n        for (let i = 0; i + 1 < us.length; i++) {\n            const a = us[i];\n            const b = us[i + 1];\n            const h = (b - a) / 3;\n            const p0 = [-d(a) - c, a];\n            const p1 = [-d(b) - c, b];\n            out.push({ p0, p1, c1: [p0[0] - dd(a) * h, p0[1] + h], c2: [p1[0] + dd(b) * h, p1[1] - h] });\n        }\n        return out;\n    };\n    const outer = pieces(0);\n    const inner = pieces(thickness)\n        .reverse()\n        .map((g) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 }));\n    let pen = replicad.draw(outer[0].p0);\n    for (const g of outer)\n        pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n    pen = pen.lineTo(inner[0].p0);\n    for (const g of inner)\n        pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n    const strip = pen.close();\n    const hw = width / 2;\n    const cx = hw - radius; // corner centre, x\n    const wallTop = height - radius; // corner centre, z: the top of the straight wall\n    const a = (pitch * Math.PI) / 180;\n    const tx = cx + radius * Math.sin(a); // where the corner meets the pitched top\n    const tz = wallTop + radius * Math.cos(a);\n    const topLen = tx / Math.cos(a); // up the slope to the ridge at x = 0\n    const cornerDeg = 90 - pitch;\n    // Wall: the strip lying flat at the floor with its crest on x = width/2, extruded up\n    const wall = strip.sketchOnPlane(\"XY\").extrude(wallTop).translate([hw, 0, 0]);\n    // Corner: the strip at the top of the wall, revolved about the corner centre line\n    // (turning +X toward +Z) until it faces up the pitched top\n    const cornerFace = strip.sketchOnPlane(\"XY\").face().translate([hw, 0, wallTop]);\n    const corner = replicad.revolution(cornerFace, [cx, 0, wallTop], [0, -1, 0], cornerDeg);\n    // Top: the strip extruded up the slope. Turning it -cornerDeg about Y sends its\n    // extrusion up the slope toward the ridge and its outward offset along the roof normal.\n    const top = strip\n        .sketchOnPlane(\"XY\")\n        .extrude(topLen)\n        .rotate(-cornerDeg, [0, 0, 0], [0, 1, 0])\n        .translate([tx, 0, tz]);\n    return new Assembly({\n        geometry: replicad.makeCompound([wall, corner, top]),\n        color: \"#A7AFB4\",\n        tags: [\"corrugated sheet\"],\n    });\n}\n"
                 },
                 {
-                  "name": "y-axis degrees",
-                  "ioValue": 0
+                  "atomType": "Rotate",
+                  "x": 0.26,
+                  "y": 0.32,
+                  "uniqueID": "id-462",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
+                    }
+                  ]
                 },
                 {
-                  "name": "z-axis degrees",
-                  "ioValue": 0
+                  "atomType": "Move",
+                  "x": 0.34,
+                  "y": 0.44,
+                  "uniqueID": "id-468",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 3657.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.42,
+                  "y": 0.56,
+                  "uniqueID": "id-474",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 }
-              ]
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-453",
+                  "ap2ID": "id-462"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-453",
+                  "ap2ID": "id-474"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-462",
+                  "ap2ID": "id-468"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-468",
+                  "ap2ID": "id-474"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-474",
+                  "ap2ID": "id-451"
+                }
+              ],
+              "fileTypeVersion": 1
             },
             {
-              "atomType": "Intersection",
+              "atomType": "Molecule",
               "x": 0.58,
               "y": 0.32,
-              "uniqueID": "id-352",
+              "uniqueID": "id-480",
+              "name": "Ridge Cap",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-482",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.18,
+                  "y": 0.2,
+                  "uniqueID": "id-484",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 130
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 3657.6
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.26,
+                  "y": 0.32,
+                  "uniqueID": "id-488",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 65
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1828.8
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.34,
+                  "y": 0.44,
+                  "uniqueID": "id-494",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 1.5
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.42,
+                  "y": 0.56,
+                  "uniqueID": "id-498",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.68,
+                  "uniqueID": "id-504",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.58,
+                  "y": 0.8,
+                  "uniqueID": "id-510",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 3657.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.66,
+                  "y": 0.2,
+                  "uniqueID": "id-516",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.74,
+                  "y": 0.32,
+                  "uniqueID": "id-522",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 2353.6
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.82,
+                  "y": 0.44,
+                  "uniqueID": "id-528",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Grey"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-484",
+                  "ap2ID": "id-488"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-488",
+                  "ap2ID": "id-494"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-494",
+                  "ap2ID": "id-498"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-498",
+                  "ap2ID": "id-504"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-498",
+                  "ap2ID": "id-516"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-504",
+                  "ap2ID": "id-510"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-510",
+                  "ap2ID": "id-516"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-516",
+                  "ap2ID": "id-522"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-522",
+                  "ap2ID": "id-528"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-528",
+                  "ap2ID": "id-482"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.66,
+              "y": 0.44,
+              "uniqueID": "id-531",
               "ioValues": [
                 {
-                  "name": "geometry1",
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
                   "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
-                  "name": "geometry2",
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -901,9 +1567,9 @@
               "ap2ID": "id-337"
             },
             {
-              "ap2Name": "geometry2",
+              "ap2Name": "Trim",
               "ap1ID": "id-325",
-              "ap2ID": "id-352"
+              "ap2ID": "id-410"
             },
             {
               "ap2Name": "geometry",
@@ -916,23 +1582,28 @@
               "ap2ID": "id-337"
             },
             {
-              "ap2Name": "geometry",
+              "ap2Name": "Profile",
               "ap1ID": "id-337",
-              "ap2ID": "id-342"
+              "ap2ID": "id-410"
             },
             {
-              "ap2Name": "geometry",
-              "ap1ID": "id-342",
-              "ap2ID": "id-346"
+              "ap2Name": "Shape3",
+              "ap1ID": "id-410",
+              "ap2ID": "id-531"
             },
             {
-              "ap2Name": "geometry1",
-              "ap1ID": "id-346",
-              "ap2ID": "id-352"
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-449",
+              "ap2ID": "id-531"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-480",
+              "ap2ID": "id-531"
             },
             {
               "ap2Name": "number or geometry",
-              "ap1ID": "id-352",
+              "ap1ID": "id-531",
               "ap2ID": "id-320"
             }
           ],
@@ -1082,19 +1753,85 @@
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.85,
+          "y": 0.8,
+          "uniqueID": "id-391",
+          "name": "Corrugated Envelope Profile",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-393",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Code",
+              "x": 0.18,
+              "y": 0.2,
+              "uniqueID": "id-395",
+              "ioValues": [
+                {
+                  "name": "width",
+                  "ioValue": 2438.4
+                },
+                {
+                  "name": "depth",
+                  "ioValue": 18
+                },
+                {
+                  "name": "thickness",
+                  "ioValue": 0
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2235.2
+                },
+                {
+                  "name": "radius",
+                  "ioValue": 600,
+                  "currentEquation": "600"
+                },
+                {
+                  "name": "wavelength",
+                  "ioValue": 76,
+                  "currentEquation": "76"
+                },
+                {
+                  "name": "inset",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "below",
+                  "ioValue": 450
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/**\n * Corrugated profile of the barge sauna: the rounded-top envelope (Maslow_Shed style)\n * with a raised-cosine corrugation following it, the same wave Maslow_Shed's Edge\n * Corrugator cuts into its ribs: d(s) = depth * (1 - cos(2*pi*s / wavelength)) / 2,\n * measured inward from the envelope, with s the distance along the envelope from the\n * top centre (a crest sits on the centre line).\n * thickness > 0: returns the corrugated sheet, a thin band between the wave and the wave\n * moved `thickness` further in. thickness = 0: returns the region inside the wave, used\n * as the notched outer edge of the ribs. `inset` moves the whole wave inward.\n * The legs run down to y = -below so a clip at the floor trims them cleanly.\n */\nfunction run(\n  width: number = 2438.4, // envelope width, crest to crest (mm)\n  height: number = 2438.4, // envelope height above the floor (mm)\n  radius: number = 600, // envelope corner radius (mm)\n  wavelength: number = 76, // corrugation pitch (mm)\n  depth: number = 18, // corrugation depth, crest to valley (mm)\n  inset: number = 0, // extra inward offset of the wave (mm)\n  thickness: number = 1, // sheet thickness; 0 returns the filled region (mm)\n  below: number = 100, // how far the legs run below the floor (mm)\n): Assembly {\n  const hw = width / 2;\n  const cx = hw - radius; // corner centre on the right\n  const cy = height - radius;\n  const topLen = cx; // straight top from the centre line to the corner\n  const arcLen = (Math.PI * radius) / 2;\n  const halfLen = topLen + arcLen + cy + below;\n  const k = (2 * Math.PI) / wavelength;\n\n  // Envelope point, tangent (direction of growing s), inward normal and curvature on the\n  // right half, at distance s from the top centre\n  const frame = (s: number) => {\n    if (s <= topLen) return { p: [s, height], t: [1, 0], n: [0, -1], curv: 0 };\n    if (s <= topLen + arcLen) {\n      const th = Math.PI / 2 - (s - topLen) / radius;\n      const c = Math.cos(th);\n      const sn = Math.sin(th);\n      return { p: [cx + radius * c, cy + radius * sn], t: [sn, -c], n: [-c, -sn], curv: 1 / radius };\n    }\n    return { p: [hw, cy - (s - topLen - arcLen)], t: [0, -1], n: [-1, 0], curv: 0 };\n  };\n  const wave = (s: number) => (depth * (1 - Math.cos(k * s))) / 2;\n  const slope = (s: number) => (depth * k * Math.sin(k * s)) / 2;\n  const point = (s: number, c: number) => {\n    const f = frame(s);\n    const d = wave(s) + c;\n    return [f.p[0] + f.n[0] * d, f.p[1] + f.n[1] * d];\n  };\n  // d/ds of point(): the tangent shrinks by (1 - d/R) on the arc, plus the wave's slope\n  const deriv = (s: number, c: number) => {\n    const f = frame(s);\n    const g = 1 - f.curv * (wave(s) + c);\n    const ds = slope(s);\n    return [f.t[0] * g + f.n[0] * ds, f.t[1] * g + f.n[1] * ds];\n  };\n\n  // Break points: every quarter wave plus where the envelope changes between straight\n  // and arc, dropping quarter breaks that would leave a sliver next to those\n  const fixed = [0, topLen, topLen + arcLen, halfLen];\n  const sList = [...fixed];\n  for (let m = 1; (m * wavelength) / 4 < halfLen; m++) {\n    const s = (m * wavelength) / 4;\n    if (fixed.every((f) => Math.abs(f - s) > wavelength / 16)) sList.push(s);\n  }\n  sList.sort((a, b) => a - b);\n\n  // Hermite cubic pieces along the right half for a given extra offset\n  const pieces = (c: number) => {\n    const out: any[] = [];\n    for (let i = 0; i + 1 < sList.length; i++) {\n      const s0 = sList[i];\n      const s1 = sList[i + 1];\n      const h = (s1 - s0) / 3;\n      const p0 = point(s0, c);\n      const p1 = point(s1, c);\n      const d0 = deriv(s0 + 1e-7, c);\n      const d1 = deriv(s1 - 1e-7, c);\n      out.push({\n        p0,\n        p1,\n        c1: [p0[0] + d0[0] * h, p0[1] + d0[1] * h],\n        c2: [p1[0] - d1[0] * h, p1[1] - d1[1] * h],\n      });\n    }\n    return out;\n  };\n  const mirror = (q: number[]) => [-q[0], q[1]];\n  const flip = (g: any) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 });\n  // From the bottom of the left leg, over the top, to the bottom of the right leg\n  const fullCurve = (c: number) => {\n    const right = pieces(c);\n    const left = right\n      .slice()\n      .reverse()\n      .map((g) => flip({ p0: mirror(g.p0), p1: mirror(g.p1), c1: mirror(g.c1), c2: mirror(g.c2) }));\n    return [...left, ...right];\n  };\n  const trace = (pen: any, segs: any[]) => {\n    for (const g of segs) pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n    return pen;\n  };\n\n  const outer = fullCurve(inset);\n  let pen = trace(replicad.draw(outer[0].p0), outer);\n  if (thickness > 0) {\n    const back = fullCurve(inset + thickness).reverse().map(flip);\n    pen = trace(pen.lineTo(back[0].p0), back);\n  }\n  return new Assembly({ geometry: pen.close(), tags: [\"corrugated profile\"] });\n}\n",
+              "compiledCode": "\"use strict\";\n/**\n * Corrugated profile of the barge sauna: the rounded-top envelope (Maslow_Shed style)\n * with a raised-cosine corrugation following it, the same wave Maslow_Shed's Edge\n * Corrugator cuts into its ribs: d(s) = depth * (1 - cos(2*pi*s / wavelength)) / 2,\n * measured inward from the envelope, with s the distance along the envelope from the\n * top centre (a crest sits on the centre line).\n * thickness > 0: returns the corrugated sheet, a thin band between the wave and the wave\n * moved `thickness` further in. thickness = 0: returns the region inside the wave, used\n * as the notched outer edge of the ribs. `inset` moves the whole wave inward.\n * The legs run down to y = -below so a clip at the floor trims them cleanly.\n */\nfunction run(width = 2438.4, // envelope width, crest to crest (mm)\nheight = 2438.4, // envelope height above the floor (mm)\nradius = 600, // envelope corner radius (mm)\nwavelength = 76, // corrugation pitch (mm)\ndepth = 18, // corrugation depth, crest to valley (mm)\ninset = 0, // extra inward offset of the wave (mm)\nthickness = 1, // sheet thickness; 0 returns the filled region (mm)\nbelow = 100) {\n    const hw = width / 2;\n    const cx = hw - radius; // corner centre on the right\n    const cy = height - radius;\n    const topLen = cx; // straight top from the centre line to the corner\n    const arcLen = (Math.PI * radius) / 2;\n    const halfLen = topLen + arcLen + cy + below;\n    const k = (2 * Math.PI) / wavelength;\n    // Envelope point, tangent (direction of growing s), inward normal and curvature on the\n    // right half, at distance s from the top centre\n    const frame = (s) => {\n        if (s <= topLen)\n            return { p: [s, height], t: [1, 0], n: [0, -1], curv: 0 };\n        if (s <= topLen + arcLen) {\n            const th = Math.PI / 2 - (s - topLen) / radius;\n            const c = Math.cos(th);\n            const sn = Math.sin(th);\n            return { p: [cx + radius * c, cy + radius * sn], t: [sn, -c], n: [-c, -sn], curv: 1 / radius };\n        }\n        return { p: [hw, cy - (s - topLen - arcLen)], t: [0, -1], n: [-1, 0], curv: 0 };\n    };\n    const wave = (s) => (depth * (1 - Math.cos(k * s))) / 2;\n    const slope = (s) => (depth * k * Math.sin(k * s)) / 2;\n    const point = (s, c) => {\n        const f = frame(s);\n        const d = wave(s) + c;\n        return [f.p[0] + f.n[0] * d, f.p[1] + f.n[1] * d];\n    };\n    // d/ds of point(): the tangent shrinks by (1 - d/R) on the arc, plus the wave's slope\n    const deriv = (s, c) => {\n        const f = frame(s);\n        const g = 1 - f.curv * (wave(s) + c);\n        const ds = slope(s);\n        return [f.t[0] * g + f.n[0] * ds, f.t[1] * g + f.n[1] * ds];\n    };\n    // Break points: every quarter wave plus where the envelope changes between straight\n    // and arc, dropping quarter breaks that would leave a sliver next to those\n    const fixed = [0, topLen, topLen + arcLen, halfLen];\n    const sList = [...fixed];\n    for (let m = 1; (m * wavelength) / 4 < halfLen; m++) {\n        const s = (m * wavelength) / 4;\n        if (fixed.every((f) => Math.abs(f - s) > wavelength / 16))\n            sList.push(s);\n    }\n    sList.sort((a, b) => a - b);\n    // Hermite cubic pieces along the right half for a given extra offset\n    const pieces = (c) => {\n        const out = [];\n        for (let i = 0; i + 1 < sList.length; i++) {\n            const s0 = sList[i];\n            const s1 = sList[i + 1];\n            const h = (s1 - s0) / 3;\n            const p0 = point(s0, c);\n            const p1 = point(s1, c);\n            const d0 = deriv(s0 + 1e-7, c);\n            const d1 = deriv(s1 - 1e-7, c);\n            out.push({\n                p0,\n                p1,\n                c1: [p0[0] + d0[0] * h, p0[1] + d0[1] * h],\n                c2: [p1[0] - d1[0] * h, p1[1] - d1[1] * h],\n            });\n        }\n        return out;\n    };\n    const mirror = (q) => [-q[0], q[1]];\n    const flip = (g) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 });\n    // From the bottom of the left leg, over the top, to the bottom of the right leg\n    const fullCurve = (c) => {\n        const right = pieces(c);\n        const left = right\n            .slice()\n            .reverse()\n            .map((g) => flip({ p0: mirror(g.p0), p1: mirror(g.p1), c1: mirror(g.c1), c2: mirror(g.c2) }));\n        return [...left, ...right];\n    };\n    const trace = (pen, segs) => {\n        for (const g of segs)\n            pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n        return pen;\n    };\n    const outer = fullCurve(inset);\n    let pen = trace(replicad.draw(outer[0].p0), outer);\n    if (thickness > 0) {\n        const back = fullCurve(inset + thickness).reverse().map(flip);\n        pen = trace(pen.lineTo(back[0].p0), back);\n    }\n    return new Assembly({ geometry: pen.close(), tags: [\"corrugated profile\"] });\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-395",
+              "ap2ID": "id-393"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
-        {
-          "ap2Name": "Profile",
-          "ap1ID": "id-209",
-          "ap2ID": "id-262"
-        },
-        {
-          "ap2Name": "Profile",
-          "ap1ID": "id-209",
-          "ap2ID": "id-286"
-        },
         {
           "ap2Name": "Profile",
           "ap1ID": "id-209",
@@ -1159,6 +1896,16 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-383",
           "ap2ID": "id-207"
+        },
+        {
+          "ap2Name": "Profile",
+          "ap1ID": "id-391",
+          "ap2ID": "id-262"
+        },
+        {
+          "ap2Name": "Profile",
+          "ap1ID": "id-391",
+          "ap2ID": "id-286"
         }
       ],
       "fileTypeVersion": 1

@@ -1656,7 +1656,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -3000
+              "ioValue": -5000
             },
             {
               "name": "yDist",
@@ -1682,7 +1682,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 3000
+              "ioValue": 5000
             },
             {
               "name": "yDist",
@@ -1708,7 +1708,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 6000
+              "ioValue": 10000
             },
             {
               "name": "yDist",
